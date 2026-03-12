@@ -1,0 +1,246 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:#0d47a1;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+}
+
+header h1{
+    font-size:22px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffc107;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(13,71,161,0.8), rgba(13,71,161,0.8)),
+    url("phonghoc.png") center/cover no-repeat;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#ffc107;
+    color:#0d47a1;
+    padding:12px 28px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* SECTION */
+.section{
+    padding:80px 60px;
+    text-align:center;
+}
+
+.section h3{
+    font-size:30px;
+    color:#0d47a1;
+    margin-bottom:40px;
+}
+
+/* SERVICES */
+.services{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:320px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card h4{
+    margin-bottom:10px;
+    color:#0d47a1;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* ABOUT */
+.about{
+    background:#e3f2fd;
+}
+
+/* CONTACT */
+.contact{
+    background:white;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+/* FOOTER */
+footer{
+    background:#0d47a1;
+    color:white;
+    padding:30px;
+    text-align:center;
+    margin-top:50px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+    nav{
+        margin-top:10px;
+    }
+    .hero h2{
+        font-size:28px;
+    }
+}
+.card-link{
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+.course-grid{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.course-card{
+    background: white;
+    width: 260px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    padding: 25px 20px 30px;
+    position: relative;
+}
+
+.course-card img{
+    width: 150px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.course-card h4{
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+.price{
+    font-size: 20px;
+    font-weight: 700;
+    color: #2e7d32;
+}
+
+.old-price{
+    text-decoration: line-through;
+    color: #999;
+    margin-left: 8px;
+    font-size: 14px;
+}
+
+.course-card .btn{
+    margin-top: 20px;
+    display: inline-block;
+    font-size: 14px;
+}
+.btn{
+    display: inline-block;
+    margin-top: 25px;
+    line-height: normal;
+}
